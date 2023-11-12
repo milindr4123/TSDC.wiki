@@ -17,7 +17,7 @@ Escenario #1 | As a user, I create and view a page. |
 Escenario #2 | As a user, I create, edit and view a page. |
 Escenario #3 | As a user, I create, publish and view a page. |
 Escenario #4 | As a user, I create, edit, delete and view a page. |
-Escenario #5 | As a user, I create a tag from the creation of a page. |
+Escenario #5 | As a user, I create, publish and unpublish a page. |
 
 Funcionalidad #3 |  |
 -- | -- |
