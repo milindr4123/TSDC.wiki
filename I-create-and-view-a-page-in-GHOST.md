@@ -1,4 +1,4 @@
-## Escenarios construidos con Kraken
+## Escenario construido con Kraken
 
 **my_first.feature**
 
