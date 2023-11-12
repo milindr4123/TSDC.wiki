@@ -4,19 +4,20 @@ Ghost versión: 5.68.0
   
 **Funcionalidades para pruebas E2E - GHOST** 
 
-Funcionalidad #1 |  |
+Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
 -- | -- |
 Escenario #1 |  |
 Escenario #2 |  |
 Escenario #3 |  |
 Escenario #4 |  |
 
-Funcionalidad #2 |  |
+Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
 -- | -- |
-Escenario #1 |  |
-Escenario #2 |  |
-Escenario #3 |  |
-Escenario #4 |  |
+Escenario #1 | As a user, I create and view a page. |
+Escenario #2 | As a user, I create, edit and view a page. |
+Escenario #3 | As a user, I create, publish and view a page. |
+Escenario #4 | As a user, I create, edit, delete and view a page. |
+Escenario #5 | As a user, I create a tag from the creation of a page. |
 
 Funcionalidad #3 |  |
 -- | -- |
