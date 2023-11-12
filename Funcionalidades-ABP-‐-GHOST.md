@@ -13,7 +13,7 @@ Escenario #4 |  |
 
 Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
 -- | -- |
-Escenario #1 | As a user, I create and view a page. |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/I-create-and-view-a-page-in-GHOST) | As a user, I create and view a page. |
 Escenario #2 | As a user, I create, edit and view a page. |
 Escenario #3 | As a user, I create, publish and view a page. |
 Escenario #4 | As a user, I create, edit, delete and view a page. |
