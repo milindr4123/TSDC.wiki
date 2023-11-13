@@ -1,0 +1,1 @@
+Check delete a tag using Ghost web app
