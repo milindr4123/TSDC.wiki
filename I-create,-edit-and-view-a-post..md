@@ -85,4 +85,13 @@ When('I Edit a Post {kraken-string}', async function (message) {
     await element.setValue(message);
 });
 ```
+***
+**properties.json**
+```javascript
+{
+    "USERNAME1": "xdxdd",
+    "PASSWORD1": "xdfff"
+}
+
+```
 
