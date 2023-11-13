@@ -35,3 +35,7 @@ Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuar
 [Escenario #3](https://github.com/milindr4123/TSDC/wiki/Edit-name-from-member-using-Ghost-web-app) | Edit name from member using Ghost web app |
 [Escenario #4](https://github.com/milindr4123/TSDC/wiki/Create,-update-and-delete-member-using-Ghost-web-app) | Create, update and delete member using Ghost web app |
 [Escenario #5](https://github.com/milindr4123/TSDC/wiki/Check-delete-options-from-member-using-Ghost-web-app) | Check delete options from member using Ghost web app |
+
+Funcionalidad #5 | Editar perfil del usuario|
+-- | -- |
+Escenario #1| |
