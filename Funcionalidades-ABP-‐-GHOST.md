@@ -22,7 +22,7 @@ Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Pági
 
 Funcionalidad #3 | Creación, Edición, Publicación y Eliminación de una Etiqueta (Tag) |
 -- | -- |
-Escenario #1 | Create tag using Ghost web app |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/Create-tag-using-Ghost-web-app#escenario-construido-con-kraken) | Create tag using Ghost web app |
 [Escenario #2](https://github.com/milindr4123/TSDC/wiki/Edit-tag-using-Ghost-web-app#escenario-construido-con-kraken) | Edit tag using Ghost web app |
 Escenario #3 | Edit and delete tag using Ghost web app |
 Escenario #4 | create, delete and add to post a tag using Ghost web app |
