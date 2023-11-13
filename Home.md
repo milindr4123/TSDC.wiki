@@ -15,9 +15,15 @@ Welcome to the TSDC wiki!
 - Las pruebas E2E con Kraken permiten detectar problemas de manera temprana.
 - Las pruebas automatizadas son reproducibles, lo que permite que se puedan ejecutar en diferentes entornos.
 - Una vez hayan sido configuradas correctamente, las pruebas E2E pueden ejecutarse automáticamente, ahorrando tiempo y esfuerzo.
+- Puede correr varias pruebas simulando varios usuarios paralelamente
+- Los usuarios paralelos se pueden comunicar
 
 #### Contras
-- Requiere una configuración previa de Node.js, JDK, SDK de Android y otras dependencias, lo que hace una configuración inicial compleja
+- Requiere una configuración previa de Node.js, JDK, SDK de Android y otras dependencias, lo que hace una configuración inicial muy compleja
+- No es posible ejecutar varias features a la vez
+- Existe muy poca documentación, se debe complementar con documentación de cucumber para entender mejor.
+- No permite la validación de contenido de los elementos, por lo que no se puede realizar una comparación de componentes en algunas pruebas.
+- Existen dos versiones, y la documentación dada está con la configuración vieja que está en Ruby
 
 ### Cypress
 
