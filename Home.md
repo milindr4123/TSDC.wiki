@@ -9,6 +9,13 @@ Welcome to the TSDC wiki!
 
 ### Kraken
 
+#### Pros
+- Las pruebas con Kraken simulan el flujo completo del usuario a través de una aplicación web, permitiendo identificar problemas en el sistema que podrían pasar desapercibidos en pruebas unitarias o de integración.
+- Permite verificar que la interfaz de usuario se muestra correctamente y que los elementos se comportan según lo esperado.
+- Las pruebas E2E con Kraken permiten detectar problemas de manera temprana.
+- Las pruebas automatizadas son reproducibles, lo que permite que se puedan ejecutar en diferentes entornos.
+- Una vez hayan sido configuradas correctamente, las pruebas E2E pueden ejecutarse automáticamente, ahorrando tiempo y esfuerzo.
+
 ### Cypress
 
 #### Pros
