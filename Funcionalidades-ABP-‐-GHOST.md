@@ -30,8 +30,8 @@ Funcionalidad #3 | Creación, Edición, Publicación y Eliminación de una Etiqu
 
 Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuario (Member) |
 -- | -- |
-Escenario #1 | Create member with name and email using Ghost web app |
-Escenario #2 | Create member with name, email and label using Ghost web app |
-Escenario #3 | Edit name from member using Ghost web app |
-Escenario #4 | Create, update and delete member using Ghost web app |
-Escenario #5 | Check delete options from member using Ghost web app |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/Create-member-with-name-and-email-using-Ghost-web-app) | Create member with name and email using Ghost web app |
+[Escenario #2](https://github.com/milindr4123/TSDC/wiki/Create-member-with-name,-email-and-label-using-Ghost-web-app) | Create member with name, email and label using Ghost web app |
+[Escenario #3](https://github.com/milindr4123/TSDC/wiki/Edit-name-from-member-using-Ghost-web-app) | Edit name from member using Ghost web app |
+[Escenario #4](https://github.com/milindr4123/TSDC/wiki/Create,-update-and-delete-member-using-Ghost-web-app) | Create, update and delete member using Ghost web app |
+[Escenario #5](https://github.com/milindr4123/TSDC/wiki/Check-delete-options-from-member-using-Ghost-web-app) | Check delete options from member using Ghost web app |
