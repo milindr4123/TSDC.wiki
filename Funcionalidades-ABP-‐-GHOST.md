@@ -38,4 +38,4 @@ Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuar
 
 Funcionalidad #5 | Editar perfil del usuario|
 -- | -- |
-Escenario #1| Update user profile using Ghost web app |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/Update-user-profile-using-Ghost-web-app) | Update user profile using Ghost web app |
