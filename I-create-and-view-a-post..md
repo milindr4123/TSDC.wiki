@@ -3,7 +3,7 @@
 **my_first.feature**
 
 ```javascript
-Feature: Creación, Edición, Publicación, Despublicación y Eliminación de una Página - Page
+Feature: Creación, Edición, Publicación, Despublicación y Eliminación de un Post- Post
 
 @user1 @web
 Scenario: As a user, I create and view a post.
