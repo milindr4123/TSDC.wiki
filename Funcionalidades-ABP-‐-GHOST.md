@@ -26,7 +26,7 @@ Funcionalidad #3 | Creación, Edición, Publicación y Eliminación de una Etiqu
 [Escenario #2](https://github.com/milindr4123/TSDC/wiki/Edit-tag-using-Ghost-web-app#escenario-construido-con-kraken) | Edit tag using Ghost web app |
 [Escenario #3](https://github.com/milindr4123/TSDC/wiki/Edit-and-assign-tag-to-a-post-using-Ghost-web-app) | Edit and assign tag to a post using Ghost web app |
 [Escenario #4](https://github.com/milindr4123/TSDC/wiki/Create,-delete-and-add-tag-using-Ghost-web-app) | create, delete and add tag using Ghost web app |
-Escenario #5 | Check delete a tag using Ghost web app |
+[Escenario #5](https://github.com/milindr4123/TSDC/wiki/Check-delete-a-tag-using-Ghost-web-app) | Check delete a tag using Ghost web app |
 
 Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuario (Member) |
 -- | -- |
