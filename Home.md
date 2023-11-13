@@ -16,6 +16,9 @@ Welcome to the TSDC wiki!
 - Las pruebas automatizadas son reproducibles, lo que permite que se puedan ejecutar en diferentes entornos.
 - Una vez hayan sido configuradas correctamente, las pruebas E2E pueden ejecutarse automáticamente, ahorrando tiempo y esfuerzo.
 
+#### Contras
+- Requiere una configuración previa de Node.js, JDK, SDK de Android y otras dependencias, lo que hace una configuración inicial compleja
+
 ### Cypress
 
 #### Pros
