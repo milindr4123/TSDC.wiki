@@ -26,6 +26,7 @@ Escenario #1 | Create tag using Ghost web app |
 Escenario #2 | Edit tag using Ghost web app |
 Escenario #3 | Edit and delete tag using Ghost web app |
 Escenario #4 | create, delete and add to post a tag using Ghost web app |
+Escenario #5 | Check delete a tag using Ghost web app |
 
 Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuario (Member) |
 -- | -- |
@@ -34,7 +35,3 @@ Escenario #2 | Create member with name, email and label using Ghost web app |
 Escenario #3 | Edit name from member using Ghost web app |
 Escenario #4 | Create, update and delete member using Ghost web app |
 Escenario #5 | Check delete options from member using Ghost web app |
-
-Funcionalidad #5 | Editar perfil del usuario |
--- | -- |
-Escenario #1 | Update user profile using Ghost web app |
