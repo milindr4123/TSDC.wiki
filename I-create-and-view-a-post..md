@@ -78,4 +78,12 @@ When('I click in Editor button', async function () {
     await element.click();
 });
 ```
+***
+**properties.json**
+```javascript
+{
+    "USERNAME1": "xdxdd",
+    "PASSWORD1": "xdfff"
+}
 
+```
