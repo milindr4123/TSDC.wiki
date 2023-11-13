@@ -6,9 +6,9 @@ Ghost versión: 5.68.0
 
 Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
 -- | -- |
-Escenario #1 |  |
-Escenario #2 |  |
-Escenario #3 |  |
+Escenario #1 | As a user, I create and view a post. |
+Escenario #2 | As a user, I create, edit and view a post. |
+Escenario #3 | As a user, I create, publish and view a post. |
 Escenario #4 |  |
 
 Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
