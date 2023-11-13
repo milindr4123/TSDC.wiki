@@ -101,12 +101,12 @@ Given('I navigate to internal tags section', async function() {
 **ghost.js**
 
 ```javascript
-describe('Create tag using Ghost web app', function() {
+describe('Edit tag using Ghost web app', function() {
     it('visits Ghost web app', function() {
         cy.fixture('tags').then((tags) => {
             cy.wrap(tags).each((tag) => {
                 signIn(tag.email, tag.password);
-                createTag(tag.tagName, tag.tagColor, tag.tagDescription);
+                editTag(tag.tagName, tag.tagColor, tag.tagDescription, tag.changeTagName);
                 deleteTag() //Esta función no va en el escenario pero se incluye para evitar llenar la aplicación de datos.
             })
         })
