@@ -3,12 +3,100 @@
 **my_first.feature**
 
 ```javascript
-
+@user4 @web
+Scenario: Como usuario creo, edito, y elimino un miembro
+  Given I navigate to page "http://localhost:2368/ghost/#/signin"
+  And I am logged
+  And I wait for 5 seconds
+  And I navigate to members section
+  And I wait for 5 seconds
+  And I navigate to create a member
+  When I fill all member fields
+  And I navigate to members section
+  And I edit a member
+  And I navigate to members section
+  Then I select the first member 
+  And I click settings button
+  And I click to delete a member
+  And I click to confirm delete a member
 ```
 ***
 **step.js**
 ```javascript
+Given('I am logged', async function() {
+    let identificationElement = await this.driver.$('#identification');
+    await identificationElement.setValue(this.email);
 
+    let passwordElement = await this.driver.$('#password');
+    await passwordElement.setValue(this.oldPassword);
+ 
+    let element = await this.driver.$('#ember5');
+    return await element.click();
+})
+Given('I navigate to members section', async function() {
+    let membersElement = await this.driver.$("a[href='#/members/']");
+    return await membersElement.click();
+})
+Given('I navigate to create a member', async function() {
+    let newMemberElement = await this.driver.$('a[href="#/members/new/"]');
+    return await newMemberElement.click();
+})
+When('I fill all member fields', async function() {
+    let emailElement = await this.driver.$('#member-email');
+    await emailElement.setValue( this.newMemberEmail);
+
+    let userElement = await this.driver.$('#member-name');
+    await userElement.setValue(this.newMemberName);
+
+    let labelsElement = await this.driver.$('input[type="search"]');
+    await labelsElement.setValue(this.newMemberLabel);
+    let addLabelsElement = await this.driver.$('.ember-power-select-options li');
+    await addLabelsElement.click();
+
+    let noteElement = await this.driver.$('textarea.gh-member-details-textarea');
+    await noteElement.setValue(this.newMemberLabel);
+
+    let saveElement = await this.driver.$('section button[data-test-button="save"]');
+    await saveElement.click();
+})
+When('I edit a member', async function() {
+    let membersElement = await this.driver.$("p.gh-members-list-email");
+    await membersElement.click();
+
+    let emailElement = await this.driver.$('#member-email');
+    await emailElement.setValue( this.newMemberEmail);
+
+    let userElement = await this.driver.$('#member-name');
+    await userElement.setValue(this.newMemberName);
+
+    let labelsElement = await this.driver.$('input[type="search"]');
+    await labelsElement.setValue(this.newMemberLabel);
+    let addLabelsElement = await this.driver.$('.ember-power-select-options li');
+    await addLabelsElement.click();
+
+    let noteElement = await this.driver.$('textarea.gh-member-details-textarea');
+    await noteElement.setValue(this.newMemberLabel);
+
+    let saveElement = await this.driver.$('section button[data-test-button="save"]');
+    await saveElement.click();
+})
+Then('I select the first member', async function() {
+    const memberElement = await this.driver.$('.gh-members-list-name');
+    await memberElement.click()
+})
+
+Then('I click settings button', async function() {
+    let settingsElement = await this.driver.$(".view-actions .gh-btn:not(.gh-btn-primary):not(.gh-btn-blue):not(.gh-btn-green):not(.gh-btn-link)");
+    await settingsElement.click();
+})
+Then('I click to delete a member', async function() {
+    let deleteElement = await this.driver.$("button span.red");
+    await deleteElement.click();
+})
+Then('I click to confirm delete a member', async function() {
+    let deleteElement = await this.driver.$('button[data-test-button="confirm"]');
+    await deleteElement.click();
+})
 ```
 
 ## Escenario construido con Cypress
