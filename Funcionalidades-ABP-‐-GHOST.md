@@ -20,23 +20,21 @@ Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Pági
 [Escenario #4](https://github.com/milindr4123/TSDC/wiki/I-create,-edit,-delete-and-view-a-page-in-GHOST) | As a user, I create, edit, delete and view a page. |
 [Escenario #5](https://github.com/milindr4123/TSDC/wiki/I-create,-publish-and-unpublish-a-page-in-GHOST)| As a user, I create, publish and unpublish a page. |
 
-Funcionalidad #3 |  |
+Funcionalidad #3 | Creación, Edición, Publicación y Eliminación de una Etiqueta (Tag) |
 -- | -- |
-Escenario #1 |  |
-Escenario #2 |  |
-Escenario #3 |  |
-Escenario #4 |  |
+Escenario #1 | Create tag using Ghost web app |
+Escenario #2 | Edit tag using Ghost web app |
+Escenario #3 | Edit and delete tag using Ghost web app |
+Escenario #4 | create, delete and add to post a tag using Ghost web app |
 
-Funcionalidad #4 |  |
+Funcionalidad #4 | Creación, Edición, Publicación y Eliminación de una Usuario (Member) |
 -- | -- |
-Escenario #1 |  |
-Escenario #2 |  |
-Escenario #3 |  |
-Escenario #4 |  |
+Escenario #1 | Create member with name and email using Ghost web app |
+Escenario #2 | Create member with name, email and label using Ghost web app |
+Escenario #3 | Edit name from member using Ghost web app |
+Escenario #4 | Create, update and delete member using Ghost web app |
+Escenario #5 | Check delete options from member using Ghost web app |
 
-Funcionalidad #5 |  |
+Funcionalidad #5 | Editar perfil del usuario |
 -- | -- |
-Escenario #1 |  |
-Escenario #2 |  |
-Escenario #3 |  |
-Escenario #4 |  |
+Escenario #1 | Update user profile using Ghost web app |
