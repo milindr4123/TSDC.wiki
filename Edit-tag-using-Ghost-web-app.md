@@ -1,0 +1,1 @@
+Edit tag using Ghost web app
