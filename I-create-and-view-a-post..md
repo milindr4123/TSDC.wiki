@@ -8,9 +8,7 @@ Feature: Creación, Edición, Publicación, Despublicación y Eliminación de un
 @user1 @web
 Scenario: As a user, I create and view a post.
   Given I navigate to post "http://localhost:2368/ghost/#/signin"
-  When  I enter email "<USERNAME1>"
-  When  I enter password "<PASSWORD1>"
-  When  I click in Sign in button
+  When  I am logged "<USERNAME1>" and "<PASSWORD1>"
   When  I click in Post link 
   When  I click in New Post link "//a[@href='#/editor/post/']"
   When  I click the Post settings button
@@ -25,32 +23,26 @@ Scenario: As a user, I create and view a post.
 ```javascript
 const { Given, When, Then } = require('@cucumber/cucumber'); 
 
-
 Given('I navigate to post {string}', async function (postURL) {
     await this.driver.url(postURL);
-  });
+});
+
+Given('I am logged {kraken-string} and {kraken-string}', async function(email, password) {
+    let identificationElement = await this.driver.$('#identification');
+    await identificationElement.setValue(email);
+
+    let passwordElement = await this.driver.$('#password');
+    await passwordElement.setValue(password);
  
-When('I enter email {kraken-string}', async function (email) {
-    let element = await this.driver.$('#identification');
-    return await element.setValue(email);
-});
-
-When('I enter password {kraken-string}', async function (password) {
-    let element = await this.driver.$('#password');
-    return await element.setValue(password);
-});
-
-When('I click in Sign in button', async function() {
     let element = await this.driver.$('#ember5');
-    await element.waitForClickable({ timeout: 5000 });
     return await element.click();
 })
 
 When('I click in Post link', async function () {
     let element = await this.driver.$('a[href="#/posts/"]');
-    await element.waitForExist({ timeout: 10000 });
-    await element.waitForDisplayed({ timeout: 10000 });    
-    await element.waitForClickable({ timeout: 10000 });
+    await element.waitForExist({ timeout: 20000 });
+    await element.waitForDisplayed({ timeout: 20000 });    
+    await element.waitForClickable({ timeout: 20000 });
     await element.click();
 });
 
@@ -72,9 +64,9 @@ When('I enter Post URL {kraken-string}', async function (url) {
 
 When('I click in Editor button', async function () {
     let element  = await this.driver.$('span.gh-post-list-cta.edit');
-    await element.waitForExist({ timeout: 3000 });
-    await element.waitForDisplayed({ timeout: 3000 });    
-    await element.waitForClickable({ timeout: 3000 });    
+    await element.waitForExist({ timeout: 20000 });
+    await element.waitForDisplayed({ timeout: 20000 });    
+    await element.waitForClickable({ timeout: 20000 });    
     await element.click();
 });
 ```
