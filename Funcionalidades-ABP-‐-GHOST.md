@@ -9,7 +9,7 @@ Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
 [Escenario #1](https://github.com/milindr4123/TSDC/wiki/I-create-and-view-a-post.) | As a user, I create and view a post. |
 [Escenario #2](https://github.com/milindr4123/TSDC/wiki/I-create,-edit-and-view-a-post.) | As a user, I create, edit and view a post. |
 [Escenario #3](https://github.com/milindr4123/TSDC/wiki/I-create,-publish-and-view-a-post.)| As a user, I create, publish and view a post. |
-[Escenario #4] (https://github.com/milindr4123/TSDC/wiki/As-a-user,-I-create,-publish-and-remove.)|  As a user, I create, publish and remove a post. |
+[Escenario #4](https://github.com/milindr4123/TSDC/wiki/As-a-user,-I-create,-publish-and-remove.)|  As a user, I create, publish and remove a post. |
 Escenario #5 |  |
 
 Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
