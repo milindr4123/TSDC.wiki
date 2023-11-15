@@ -137,6 +137,17 @@ async function createPost(name, description){
      
 }
 
+function openPostView(){
+    cy.get('[data-test-nav="posts"]').should('exist').and('be.visible')
+    cy.get('[data-test-nav="posts"]').click()
+}
+
+function openNewPostView(){
+    cy.contains('span', 'New post').as('spanConTexto');
+    cy.get('@spanConTexto').click();
+}
+
+
 function deletePost(){
     cy.contains('span','Delete').click();
     cy.wait(2000);
