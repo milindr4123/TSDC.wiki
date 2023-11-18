@@ -138,24 +138,3 @@ async function waitForElement(element) {
     await element.waitForDisplayed({ timeout: 20000 });    
     await element.waitForClickable({ timeout: 20000 }); 
   }
-
-
-```
-***
-**post.js**
-
-```javascript
-[
-    {
-        "name": "Represent a superadmin user",
-        "email": "sebasmiranda1393@gmail.com",
-        "password": "Comercio2020*",
-        "postName": "TestNewPost",
-        "postColor": "0000FF",
-        "postDescription": "Este es un post de prueba",
-        "changePostName": "Nombre diferente"
-    }
-]
-
-```
-
