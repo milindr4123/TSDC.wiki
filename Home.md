@@ -39,6 +39,8 @@ Welcome to the TSDC wiki!
 - Si no eres muy bueno en JS puede que tengas dificultades al principio para realizar las pruebas
 - Se encuentra limitado para aplicaciones web, lo cual para este proyecto no afecta en nada pero si podría ser una buena opción implementar estas pruebas en movil
 
+# Semana 6
+
 ## Herramientas de Pruebas de Regresión Visual - VRT
 
 ### Resemble JS 
