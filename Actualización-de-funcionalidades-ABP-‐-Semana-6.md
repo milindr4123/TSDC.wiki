@@ -1,7 +1,7 @@
 # Aplicación bajo pruebas (ABP) : Ghost Aplication Web  
 
 ## Ghost versión: 5.73.2
-** URL: http://localhost:3002/ghost **
+**URL: http://localhost:3002/ghost**
 **Funcionalidades para pruebas E2E - GHOST** 
 
 Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
