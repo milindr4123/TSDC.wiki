@@ -1,9 +1,10 @@
 # Aplicación bajo pruebas (ABP) : Ghost Aplication Web  
 
 ## Ghost versión: 5.73.2
-**URL: http://localhost:3002/ghost**
 
-**Funcionalidades para pruebas E2E - GHOST** 
+### URL: http://localhost:3002/ghost
+
+### Funcionalidades para pruebas E2E - GHOST
 
 Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
 -- | -- | 
@@ -42,9 +43,9 @@ Funcionalidad #5 | Editar perfil del usuario|
 [Escenario #1](https://github.com/milindr4123/TSDC/wiki/Update-user-profile-using-Ghost-web-app) | Update user profile using Ghost web app |
 
 ## Ghost versión: 3.42.0
-**URL: http://localhost:3001/ghost**
+### URL: http://localhost:3001/ghost
 
-**Funcionalidades para pruebas E2E - GHOST** 
+### Funcionalidades para pruebas E2E - GHOST
 
 Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
 -- | -- |
