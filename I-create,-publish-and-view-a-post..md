@@ -122,102 +122,197 @@ async function waitForElement(element) {
   }
 
 ```
-
-
 ## Escenario construido con Cypress
 
 **post.feature**
 
 ```javascript
-describe('Edit and delete post using Ghost web app', function() {
-    it('visits Ghost web app', function() {
-        cy.fixture('post').then((post) => {
-            cy.wrap(post).each((post) => {
-                signIn(post.email, post.password);
-                editDeletePost(post.postName, post.postColor, post.postDescription, post.changePostName);
-            })
-        })
-    })
-})
-
-
-
-function signIn(user, password){
-    cy.visit('http://localhost:2368/ghost/#/signin');
-    cy.wait(1000);
-    cy.get('input').then(inputs => {
-        var inputText = inputs.get(0);
-        var inputPassword = inputs.get(1);
-        cy.wrap(inputText).type(user, {force: true});
-        cy.wrap(inputPassword).type(password, {force: true});
-        
-    });
-    cy.wait(2000);
-    cy.get('button#ember5').click()
-    cy.wait(2000);
-    cy.url().then((url) => {
-        if(url == 'http://localhost:2368/ghost/#/dashboard'){
-            cy.url().should('eq', 'http://localhost:2368/ghost/#/dashboard');
-            cy.get('.gh-user-avatar').should('exist').and('be.visible')
-        }else{
-            throw new Error('No ingresó a la aplicación');
-        }
-    })
-}
-
-async function editPost(name, description){
-    openPostView();
-    openNewPostView();
-    cy.get('[placeholder="Post title"]').type(name, {force: true})
-    cy.wait(1000);
-    cy.get('p[data-koenig-dnd-droppable="true"]').type(description, {force: true})
-    cy.wait(1000);
-    cy.contains('span','Posts').click();
-    cy.wait(1000);
-    cy.get('div[class="gh-posts-list-item-group"]').eq(2).click();
-    cy.wait(1000);
-    cy.get('button[title="Settings"]').click();
-    cy.wait(1000);
-}
-
-function openPostView(){
-    cy.get('[data-test-nav="posts"]').should('exist').and('be.visible')
-    cy.get('[data-test-nav="posts"]').click()
-}
-
-function openNewPostView(){
-    cy.contains('span', 'New post').as('spanConTexto');
-    cy.get('@spanConTexto').click();
-}
-
-async function editDeletePost(name, description){
-    openPostView();
-    openNewPostView();
-    cy.get('[placeholder="Post title"]').type(name, {force: true})
-    cy.wait(1000);
-    cy.get('p[data-koenig-dnd-droppable="true"]').type(description, {force: true})
-    cy.wait(1000);
-    cy.contains('span','Posts').click();
-    cy.wait(2000);
-    cy.contains('span','Publish').click();    
-}
-
+Feature: Creación, Edición, Publicación, Despublicación y Eliminación de una Publicación - Post
+     
+    Scenario: As a user, I create and publish a post.
+        Given I navigate to Ghost
+        When  I Enter Address Email
+        And   I Enter Password
+        And   I Click in Sign In
+        Then  I should be redirected to Dashboard
+        When  I click in Posts
+        Then  I should be redirected to the Posts
+        When  I Click the "New post" Button
+        Then  I should be redirected to the new post
+        When  I Enter Title "New Post in GHOST 3"
+        And   I click the Settings Button
+        Then  The Settings Menu should be opened
+        When  I click again on the Settings Button
+        And   I Click in Preview Button
+        And   I Click in Editor Button
+        And   I Click in Publish Button
+        And   I Click in Continue, final review button
+        And   I Click in Publish Post, right now button
+        Then  I should be redirected to the Published Post
 ```
 ***
 **post.js**
 
 ```javascript
-[
-    {
-        "name": "Represent a superadmin user",
-        "email": "sebasmiranda1393@gmail.com",
-        "password": "Comercio2020*",
-        "postName": "TestNewPost",
-        "postColor": "0000FF",
-        "postDescription": "Este es un post de prueba",
-        "changePostName": "Nombre diferente"
-    }
-]
+Given('I navigate to Ghost', () => {
+  cy.visit("http://localhost:2368/ghost/#/signin");
+  cy.screenshot('SignInGhost');
+});
 
+When("I Enter Address Email", () => {
+  cy.get("#identification").type("j.corredore@uniandes.edu.co");
+  cy.screenshot('EnterYourEmail');
+  cy.wait(1000);
+});
+
+When("I Enter Password", () => {
+  cy.get("#password").type("01234567890");
+  cy.screenshot('EnterYourPassword');
+  cy.wait(1000);
+});
+
+When("I Click in Sign In", () => {
+  cy.get("#ember5").click();
+  cy.screenshot('ClickSignInButton');
+  cy.wait(2000);
+});
+
+Then("I should be redirected to Dashboard", () => {
+  cy.url().should("eq", "http://localhost:2368/ghost/#/dashboard");
+  cy.screenshot('DashboardPage');
+  cy.wait(5000);
+});
+
+When("I click in Posts", () => {
+  cy.get("a[href='#/posts/'][data-test-nav='posts']").click();
+  cy.screenshot('PostsLink');
+  cy.wait(3000);
+});
+
+Then("I should be redirected to the Posts", () => {
+  cy.url().should("eq", "http://localhost:2368/ghost/#/posts");
+  cy.screenshot('PostsPage');
+  cy.wait(5000);
+});
+
+When('I Click the {string} Button', (linkText) => {
+  cy.get('section.view-actions').contains(linkText).click();
+  cy.screenshot('NewPostsButton');
+  cy.wait(5000);
+});
+
+Then("I should be redirected to the new post", () => {
+  cy.url().should("eq", "http://localhost:2368/ghost/#/editor/post");
+  cy.screenshot('NewPostRedirect');
+  cy.wait(2000);
+});
+
+When("I Enter Title {string}", (title) => {
+  cy.get("textarea.gh-editor-title").type(title);
+  cy.screenshot('EnterTitlePost');
+  cy.wait(1000);
+});
+
+When("I click the Settings Button", () => {
+  cy.get("button.settings-menu-toggle").click();
+  cy.screenshot('SettingsButton');
+  cy.wait(2000);
+});
+
+Then('The Settings Menu should be opened', () => {
+  cy.get('div.settings-menu-container').should('be.visible');
+  cy.screenshot('SettingsMenuVisible');
+  cy.wait(2000);
+});
+
+When("I click again on the Settings Button", () => {
+  cy.get("button.settings-menu-toggle").click();
+  cy.screenshot('SettingsMenuAgain');
+  cy.wait(1000);
+});
+
+When("I Click in Preview Button", () => {
+  cy.get('button[data-test-button="publish-preview"]').click();
+  cy.screenshot('PreviewButton');
+  cy.wait(5000);
+});
+
+When("I Click in Editor Button", () => {
+  cy.get('.left').find('button.gh-editor-back-button').click()
+  cy.screenshot('EditorButton');
+  cy.wait(5000);
+});
+
+Then("I should be redirected to the Post", () => {
+  cy.url().should("include", "http://localhost:2368/ghost/#/editor/post");
+  cy.screenshot('PostsPage');
+  cy.wait(5000);
+});
+
+When("I Click in Posts link again", () => {
+  cy.get("a[href='#/posts/'].gh-editor-back-button").click();
+  cy.screenshot('PostLinkAgain');
+  cy.wait(2000);
+});
+
+When("I Enter Edit Title {string}", (title) => {
+  cy.get("textarea.gh-editor-title").type(title);
+  cy.screenshot('EnterTitlePage');
+  cy.wait(1000);
+});
+
+When("I Click in Publish Button", () => {
+  cy.get('section button[data-test-button="publish-flow"]').click();
+  cy.screenshot('PublishButton');
+  cy.wait(5000);
+});
+
+When("I Click in Continue, final review button", () => {
+  cy.get('button[data-test-button="continue"]').click()
+  cy.screenshot('ContinuePublish');
+  cy.wait(2000);
+});
+
+When("I Click in Publish Post, right now button", () => {
+  cy.get('button[data-test-button="confirm-publish"]').click();
+  cy.screenshot('ConfirmPublish');
+  cy.wait(3000);
+});
+
+When("I click in Published Post", () => {
+  cy.get('div.gh-post-bookmark-content').click();
+  cy.screenshot('PostPublished');
+  cy.wait(3000);
+});
+
+Then("I should be redirected to the Published Post", () => {
+  cy.url().should("include", "http://localhost:2368/ghost/#/editor/post/");
+  cy.screenshot('NewPostRedirected');
+  cy.wait(2000);
+});
+
+Then("I should be redirected", () => {
+  cy.url().should("eq", "http://localhost:2368/ghost/#/posts");
+  cy.screenshot('Posts');
+  cy.wait(2000);
+});
+
+When("I Click in Back to Editor Link", () => {
+  cy.get('button[data-test-button="back-to-editor"]').click();
+  cy.screenshot('BackToEditor');
+  cy.wait(3000);
+});
+
+When("I Click in Unpublish Button", () => {
+  cy.get('section button[data-test-button="update-flow"]').click();
+  cy.screenshot('UnpublishButton');
+  cy.wait(3000);
+});
+
+When("I Click in Unpublish and revert to private draft Button", () => {
+  cy.get('button[data-test-button="revert-to-draft"]').click();
+  cy.screenshot('Unpublish');
+  cy.wait(3000);
+});
 ```
 
