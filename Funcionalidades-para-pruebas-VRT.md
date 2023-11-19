@@ -44,4 +44,4 @@ Funcionalidad| Creación, Edición, Publicación y Eliminación de una Etiqueta 
 
 Funcionalidad| Editar perfil del usuario|
 -- | -- |
-[Escenario #1](https://github.com/milindr4123/TSDC/wiki/Update-user-profile-using-Ghost-web-app) | Update user profile using Ghost web app |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/User-Profile-in-GHOST-3.42) | Update user profile using Ghost web app |
