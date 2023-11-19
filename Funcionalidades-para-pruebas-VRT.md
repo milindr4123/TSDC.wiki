@@ -38,9 +38,9 @@ Funcionalidad | Creación, Edición, Publicación y Eliminación de una Página 
 Funcionalidad| Creación, Edición, Publicación y Eliminación de una Etiqueta (Tag) |
 -- | -- |
 [Escenario #1](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-3.42) | Create tag using Ghost web app |
-[Escenario #2](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-3.42) | Edit tag using Ghost web app |
-[Escenario #3](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-3.42) | Edit and assign tag to a post using Ghost web app |
-[Escenario #4](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-3.42) | create, delete and add tag using Ghost web app |
+[Escenario #2](https://github.com/milindr4123/TSDC/wiki/Edit-Tags-in-GHOST-3.42) | Edit tag using Ghost web app |
+[Escenario #3](https://github.com/milindr4123/TSDC/wiki/Edit-Assign-Tags-in-GHOST-3.42) | Edit and assign tag to a post using Ghost web app |
+[Escenario #4](https://github.com/milindr4123/TSDC/wiki/Delete-Tags-in-GHOST-3.42) | create, delete and add tag using Ghost web app |
 
 Funcionalidad| Editar perfil del usuario|
 -- | -- |
