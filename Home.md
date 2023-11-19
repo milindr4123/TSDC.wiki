@@ -38,3 +38,40 @@ Welcome to the TSDC wiki!
 - Tiene muchas limitaciones al realizar pruebas, aún podrían implementar mas funcionalidades que ayuden un poco más al desarrollador
 - Si no eres muy bueno en JS puede que tengas dificultades al principio para realizar las pruebas
 - Se encuentra limitado para aplicaciones web, lo cual para este proyecto no afecta en nada pero si podría ser una buena opción implementar estas pruebas en movil
+
+## Herramientas de Pruebas de Regresión Visual - VRT
+
+### Resemble JS 
+
+#### Pros
+- Útil para comparaciones visuales simples.
+- Adecuada para proyectos que se centran en imágenes estáticas.
+- Realiza comparaciones visuales precisas entre imágenes.
+- Facilita la detección de cambios en la apariencia de una interfaz de usuario.
+- Fácil de implementar.
+- Permite ajustar la tolerancia para las diferencias visuales.
+- Puede utilizarse en diversas plataformas y entornos de desarrollo.
+
+#### Contras
+- La precisión de las comparaciones visuales puede llegar depender de los entornos de ejecución.
+- Carece de funcionalidades avanzadas
+- Se centra solo en la comparación visual de imágenes estáticas
+- Requiere de configuraciones y ajustes manuales para adaptarse a los requisitos específicos del proyecto web
+
+### Backstop JS
+
+#### Pros
+- Identifica cambios que para un tester podrían ser difíciles de detectar.
+- Facilita la identificación de cambios visuales inesperados.
+- Permite ejecutar pruebas de regresión visual de manera eficiente y consistente ya que se puede integrar a flujos de pruebas automatizadas.
+- Ofrece una interfaz gráfica para visualizar y comparar los resultados.
+- Genera reporte de errores detectados sobre la interfaz de usuario.
+- Permite asegurar que los cambios en el código no afecten negativamente la apariencia de la aplicación.
+- Es una de las herramientas más completas para pruebas de regresión visual.
+
+#### Contras
+- La configuración inicial puede ser compleja.
+- Al utilizar tecnologías como Puppeteer o PhantomJS para realizar capturas de pantalla y comparaciones visuales, Backstop JS tiene dependencia de estas herramientas.
+- Puede llegar a requerir recursos significativos de hardware al ejecutar grandes conjuntos de pruebas en paralelo.
+- Los cambios en las versiones de Puppeteer, PhantomJS u otras dependencias pueden afectar la funcionalidad de BackstopJS.
+- Requiere de una alta curva de aprendizaje.
