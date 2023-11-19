@@ -1,8 +1,8 @@
-Aplicación bajo pruebas (APB) : Ghost Aplication Web  
+# Funcionalidades para Pruebas de Regresión Visual - VRT
+## Aplicación Bajo Pruebas (APB) : Ghost Aplication Web 
+
 URL: http://localhost:2368/ghost  
 Ghost versión: 5.73.2
-  
-**Funcionalidades para pruebas VRT - GHOST** 
 
 Funcionalidad | Creación, Edición, Publicación y Eliminación de una Página (Page) |
 -- | -- |
@@ -14,12 +14,8 @@ Funcionalidad | Creación, Edición, Publicación y Eliminación de una Página 
 
 
 ***
-
-Aplicación bajo pruebas (APB) : Ghost Aplication Web  
-URL: http://localhost:3001/ghost 
+URL: http://localhost:3001/ghost  
 Ghost versión: 3.42
-  
-**Funcionalidades para pruebas VRT - GHOST** 
 
 Funcionalidad | Creación, Edición, Publicación y Eliminación de una Página (Page) |
 -- | -- |
