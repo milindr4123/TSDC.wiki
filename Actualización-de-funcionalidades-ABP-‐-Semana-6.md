@@ -2,6 +2,7 @@
 
 ## Ghost versión: 5.73.2
 **URL: http://localhost:3002/ghost**
+
 **Funcionalidades para pruebas E2E - GHOST** 
 
 Funcionalidad #1 | Creación, Edición, Publicación y Eliminación de un Post |
@@ -42,6 +43,7 @@ Funcionalidad #5 | Editar perfil del usuario|
 
 ## Ghost versión: 3.42.0
 **URL: http://localhost:3001/ghost**
+
 **Funcionalidades para pruebas E2E - GHOST** 
 
 Funcionalidad #2 | Creación, Edición, Publicación y Eliminación de una Página (Page) |
