@@ -21,7 +21,7 @@ Funcionalidad | Creación, Edición, Publicación y Eliminación de una Etiqueta
 
 Funcionalidad | Editar perfil del usuario|
 -- | -- |
-[Escenario #1](https://github.com/milindr4123/TSDC/wiki/User-Profile-in-GHOST%E2%80%905.73.2) | Update user profile using Ghost web app |
+[Escenario #1](https://github.com/milindr4123/TSDC/wiki/User-Profile-in-GHOST-5.73.2) | Update user profile using Ghost web app |
 
 ***
 URL: http://localhost:3001/ghost  
