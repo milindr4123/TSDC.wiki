@@ -41,6 +41,9 @@ Welcome to the TSDC wiki!
 
 # Semana 6
 
+## Escenarios de pruebas actualizados
+[Funcionalidades ABP ‐ GHOST](https://github.com/milindr4123/TSDC/wiki/Actualizaci%C3%B3n-de-funcionalidades-ABP-%E2%80%90-Semana-6)
+
 ## Herramientas de Pruebas de Regresión Visual - VRT
 
 ### Resemble JS 
