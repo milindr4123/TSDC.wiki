@@ -16,12 +16,12 @@ Funcionalidad | Creación, Edición, Publicación y Eliminación de una Etiqueta
 -- | -- |
 [Escenario #1](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-5.73.2) | Create tag using Ghost web app |
 [Escenario #2](https://github.com/milindr4123/TSDC/wiki/Edit-tag-using-Ghost-web-app-Ghost-5.73) | Edit tag using Ghost web app |
-[Escenario #3](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-5.73.2) | Edit and assign tag to a post using Ghost web app |
-[Escenario #4](https://github.com/milindr4123/TSDC/wiki/Tags-in-GHOST-5.73.2) | create, delete and add tag using Ghost web app |
+[Escenario #3]() | Edit and assign tag to a post using Ghost web app |
+[Escenario #4]() | create, delete and add tag using Ghost web app |
 
 Funcionalidad | Editar perfil del usuario|
 -- | -- |
-[Escenario #1](https://github.com/milindr4123/TSDC/wiki/User-Profile-in-GHOST-5.73.2) | Update user profile using Ghost web app |
+[Escenario #1]() | Update user profile using Ghost web app |
 
 ***
 URL: http://localhost:3001/ghost  
