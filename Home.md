@@ -17,7 +17,7 @@ Welcome to the TSDC wiki!
 - **/backstop/backstop_data/html_report/report_5.html**
 
 ## Enlace al video de explicación
-[Enlace al video](https://github.com/milindr4123/TSDC/wiki/Funcionalidades-para-pruebas-VRT)
+[Enlace al video](https://youtu.be/rTh4BQayZsw)
 
 ## Herramientas de Pruebas de Regresión Visual - VRT
 
