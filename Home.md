@@ -6,9 +6,9 @@ Welcome to the TSDC wiki!
 [Funcionalidades ABP ‐ GHOST](https://github.com/milindr4123/TSDC/wiki/Funcionalidades-para-pruebas-VRT)
 
 ## Reportes generados con ResembleJS y BackstopJS
-**ResembleJS:** En este reporte se encuentran las pruebas realizadas con cypress, en este caso los 5 escenarios del CRUD de Pages /resemble/results/2023-11-19T23.25.58.260Z/report.html
+**ResembleJS:** En este reporte se encuentran las pruebas realizadas con cypress, en este caso los 5 escenarios del CRUD de Pages **/resemble/results/2023-11-19T23.25.58.260Z/report.html**
 
-**BackstopJS:** En este reporte se encuentran las pruebas realizadas con kraken, en este caso 4 escenarios del CRUD de Tags y 1 escenario de Profile /backstop/backstop_data/html_report/report_1.html
+**BackstopJS:** En este reporte se encuentran las pruebas realizadas con kraken, en este caso 4 escenarios del CRUD de Tags y 1 escenario de Profile **/backstop/backstop_data/html_report/report_1.html**
 
 ## Herramientas de Pruebas de Regresión Visual - VRT
 
