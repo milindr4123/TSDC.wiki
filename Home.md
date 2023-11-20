@@ -9,6 +9,9 @@ Welcome to the TSDC wiki!
 **ResembleJS:** En este reporte se encuentran las pruebas realizadas con cypress, en este caso los 5 escenarios del CRUD de Pages 
 - **/resemble/results/2023-11-19T23.25.58.260Z/report.html**
 
+## Enlace al video de explicación
+[Enlace al video](https://github.com/milindr4123/TSDC/wiki/Funcionalidades-para-pruebas-VRT)
+
 **BackstopJS:** En este reporte se encuentran las pruebas realizadas con kraken, en este caso 4 escenarios del CRUD de Tags y 1 escenario de Profile
 - **/backstop/backstop_data/html_report/report_1.html**
 - **/backstop/backstop_data/html_report/report_2.html**
