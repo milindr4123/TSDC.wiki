@@ -10,8 +10,10 @@ Welcome to the TSDC wiki!
 
 **BackstopJS:** En este reporte se encuentran las pruebas realizadas con kraken, en este caso 4 escenarios del CRUD de Tags y 1 escenario de Profile
 - **/backstop/backstop_data/html_report/report_1.html**
-- **/backstop/backstop_data/html_report/report_1.html**
-- **/backstop/backstop_data/html_report/report_1.html**
+- **/backstop/backstop_data/html_report/report_2.html**
+- **/backstop/backstop_data/html_report/report_3.html**
+- **/backstop/backstop_data/html_report/report_4.html**
+- **/backstop/backstop_data/html_report/report_5.html**
 
 ## Herramientas de Pruebas de Regresión Visual - VRT
 
