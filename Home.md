@@ -1,6 +1,7 @@
 Welcome to the TSDC wiki!
 # Semana 7
 ## Generación 120 escenarios
+[120 escenarios](https://github.com/milindr4123/TSDC/wiki/Generaci%C3%B3n-120-escenarios)
 
 # Semana 6
 
