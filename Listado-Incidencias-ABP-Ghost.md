@@ -42,3 +42,10 @@ A continuación se listan las incidencias encontradas en la ejecución de las pr
 | #41 | Generación de datos - URL inválida (Meta Data Post) |
 | #42 | Generación de datos - Campo Excerpt con más caracteres de los permitidos (Post)  |
 | #46 | Create newsletter |
+| #47 | Validaciones faltantes en la creación de Posts |
+| #48 | No es permitida la eliminación de un Tag desde el menú de configuración de un Post |
+| # |  |
+| # |  |
+| # |  |
+| # |  |
+| # |  |
