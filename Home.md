@@ -12,7 +12,13 @@ Inventario de pruebas
 ### Internacionalización de la aplicación Ghost Admin
 Se exploró la internacionalización en relación con el administrador del CMS Ghost. Al revisar la documentación de la herramienta, se observó que actualmente solo permite la traducción del tema a diferentes idiomas desde la perspectiva del usuario tipo miembro, limitando esta función solo a la aplicación y no al panel de administración. Sin embargo, se identificó un inconveniente importante: el tema de traducción se encuentra en una fase BETA, lo que significa que no abarca la traducción completa del sitio, sino únicamente algunas secciones.
 
+![image](https://github.com/milindr4123/TSDC/assets/136016562/cd3aa8fd-9cc1-4fbd-b0c1-247cd2ba3924)
+#### Información del sitio oficial de Ghost
+
 Además, se intentó llevar a cabo pruebas utilizando RiPuppet para forzar la traducción de la aplicación en el navegador, prescindiendo de la funcionalidad headless. No obstante, al cambiar el idioma y navegar por el sitio, se evidenció un desajuste en el diseño y las pruebas resultaron fallidas.
+
+![image](https://github.com/milindr4123/TSDC/assets/136016562/9db9cfb2-3391-44b5-8d19-082dc5c7aec3)
+#### Ejemplo de sitio web del administrador de Ghost traducido por el navegador
 
 A pesar de esta experiencia negativa, la investigación proporcionó información valiosa sobre el estado actual de la aplicación, señalando posibles áreas de mejora para futuras versiones del CMS Ghost.
 
