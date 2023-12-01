@@ -4,6 +4,8 @@ Welcome to the TSDC wiki!
 
 ## Estrategia de pruebas
 
+## Pruebas exploratorias - Semana 8
+
 ## Listado de incidencias
 [Incidencias en ABP Ghost](https://github.com/milindr4123/TSDC/wiki/Listado-Incidencias-ABP-Ghost)
 
