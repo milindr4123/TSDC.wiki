@@ -44,8 +44,10 @@ A continuación se listan las incidencias encontradas en la ejecución de las pr
 | #46 | Create newsletter |
 | #47 | Validaciones faltantes en la creación de Posts |
 | #48 | No es permitida la eliminación de un Tag desde el menú de configuración de un Post |
-| # |  |
-| # |  |
-| # |  |
-| # |  |
-| # |  |
+| #49 | No es permitida la eliminación del "Author" desde el menú de configuración de un Post |
+| #50 | Validaciones faltantes en la creación de una Página (Page) |
+| #51 | No es permitida la eliminación de un Tag desde el menú de configuración de un Post |
+| #52 | No es permitida la eliminación del "Author" desde el menú de configuración de una Página (Page) |
+| #53 | Error en autenticación |
+| #54 | Error visualización Filtrar Miembros |
+| #55 | Error visualización icono configuraciones en Members |
