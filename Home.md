@@ -3,9 +3,11 @@ Welcome to the TSDC wiki!
 # Semana 8
 
 ## Estrategia de pruebas
+Estrategia de pruebas
 
 ## Pruebas exploratorias - Semana 8
-[Pruebas exploratorias Ghost](https://github.com/milindr4123/TSDC/wiki/Pruebas-exploratorias-%E2%80%90-Semana-8)
+Funcionalidades Identificadas
+Inventario de pruebas
 
 ## Listado de incidencias
 [Incidencias en ABP Ghost](https://github.com/milindr4123/TSDC/wiki/Listado-Incidencias-ABP-Ghost)
