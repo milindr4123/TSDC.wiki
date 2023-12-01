@@ -6,7 +6,7 @@ Welcome to the TSDC wiki!
 Estrategia de pruebas
 
 ## Pruebas exploratorias - Semana 8
-Funcionalidades Identificadas
+Funcionalidades Identificadas  
 Inventario de pruebas
 
 ## Listado de incidencias
