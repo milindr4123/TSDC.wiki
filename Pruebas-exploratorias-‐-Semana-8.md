@@ -18,7 +18,7 @@
 |F-4|30/11/2023|CorredorJeniffer|Generar nuevo Member|Creación de un miembro para el sistema, estos son los usuarios o clientes de la aplicación que se esta desarrollando con Ghost, para lograr crear un miembro, se debe llenar un formulario o en el home de la aplicación o desde el administrador del sistema, opción "Members" , clic en el botón "New" y diligenciar el formulario.|
 
 ## Escenarios de pruebas ejecutados
-|Identificador de la prueba|Fecha|Autor/Tester|Funcionalidad|Requerimiento|Tipo Escenario|Nombre del escenario| Errores encontrados (Id de las incidencias) | ViewPort |
+|Id Prueba|Fecha|Autor/Tester|Funcionalidad|Requerimiento|Tipo Escenario|Nombre del escenario|Id Incidencia| ViewPort |
 |--|--|--|--|--|--|--|--|--|
 |PE-1|30/11/2023|CorredorJeniffer|Creación y publicación de un Post|Funcional|Positivo|Creación de un Post con los datos básicos (Add feature image, Post title y cuerpo o contenido del Post) solicitados.|No aplica|375px × 667px|
 |PE-2|30/11/2023|CorredorJeniffer|Creación y publicación de un Post|Funcional|Negativo|Creación de un Post sin información. Se crea el Post con titulo (Untitled)|Incidencia #47|375px × 667px|
