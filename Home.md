@@ -9,6 +9,13 @@ Estrategia de pruebas
 Funcionalidades Identificadas  
 Inventario de pruebas
 
+### Internacionalización de la aplicación Ghost Admin
+Se exploró la internacionalización en relación con el administrador del CMS Ghost. Al revisar la documentación de la herramienta, se observó que actualmente solo permite la traducción del tema a diferentes idiomas desde la perspectiva del usuario tipo miembro, limitando esta función solo a la aplicación y no al panel de administración. Sin embargo, se identificó un inconveniente importante: el tema de traducción se encuentra en una fase BETA, lo que significa que no abarca la traducción completa del sitio, sino únicamente algunas secciones.
+
+Además, se intentó llevar a cabo pruebas utilizando RiPuppet para forzar la traducción de la aplicación en el navegador, prescindiendo de la funcionalidad headless. No obstante, al cambiar el idioma y navegar por el sitio, se evidenció un desajuste en el diseño y las pruebas resultaron fallidas.
+
+A pesar de esta experiencia negativa, la investigación proporcionó información valiosa sobre el estado actual de la aplicación, señalando posibles áreas de mejora para futuras versiones del CMS Ghost.
+
 ## Listado de incidencias
 [Incidencias en ABP Ghost](https://github.com/milindr4123/TSDC/wiki/Listado-Incidencias-ABP-Ghost)
 
