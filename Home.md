@@ -6,11 +6,11 @@ Welcome to the TSDC wiki!
 [Enlace](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadas305/EQb4rQyzBqZGrwihb1fjpAwBkhfuqKk8oHNtYpzjgW08pA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=6rhjDl)
 
 ## Estrategia de pruebas
-Estrategia de pruebas
+[Estrategia de pruebas](https://drive.google.com/file/d/1FYoaqwIirPKlvYSl5MdJp3st83HZV2fk/view?usp=drive_link)
 
 ## Pruebas exploratorias - Semana 8
-Funcionalidades Identificadas  
-Inventario de pruebas
+[Funcionalidades Identificadas ](https://docs.google.com/spreadsheets/d/17Wd-1EsiNoQNu_JyLZrLmrfoVxX0TW9L/edit?usp=drive_link&ouid=107583450245142203755&rtpof=true&sd=true)  
+[Inventario de pruebas](https://docs.google.com/spreadsheets/d/1N9bmTo-hmBWBHmu4pxQa92xLdRCxlgtO/edit?usp=drive_link&ouid=107583450245142203755&rtpof=true&sd=true)
 
 ### RIPuppet Ghost Admin
 Durante las pruebas con rippers, se empleó y ajustó el repositorio [RIPuppetCoursera-Main](https://github.com/TheSoftwareDesignLab/RIPuppetCoursera) para facilitar el inicio de sesión en la plataforma Ghost en su versión 5.73.2. Adicionalmente, se implementó la funcionalidad de evaluar el comportamiento del sistema en distintos dispositivos mediante pruebas en diversos tamaños de pantalla. En la ruta [results/2023-12-02T03.18.22.497Z/chromium](https://github.com/milindr4123/TSDC/tree/main/RIPuppet/results/2023-12-02T03.18.22.497Z/chromium) se encuentran los resultados de estas pruebas utilizando la herramienta. Asimismo, en la carpeta de screenshots se pueden observar imágenes correspondientes a los diferentes tamaños de pantalla empleados para probar la aplicación.
