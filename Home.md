@@ -9,6 +9,9 @@ Estrategia de pruebas
 Funcionalidades Identificadas  
 Inventario de pruebas
 
+### RIPuppet Ghost Admin
+Durante las pruebas con rippers, se empleó y ajustó el repositorio [RIPuppetCoursera-Main](https://github.com/TheSoftwareDesignLab/RIPuppetCoursera) para facilitar el inicio de sesión en la plataforma Ghost en su versión 5.73.2. Adicionalmente, se implementó la funcionalidad de evaluar el comportamiento del sistema en distintos dispositivos mediante pruebas en diversos tamaños de pantalla. En la ruta [results/2023-12-02T03.18.22.497Z/chromium](https://github.com/milindr4123/TSDC/tree/main/RIPuppet/results/2023-12-02T03.18.22.497Z/chromium) se encuentran los resultados de estas pruebas utilizando la herramienta. Asimismo, en la carpeta de screenshots se pueden observar imágenes correspondientes a los diferentes tamaños de pantalla empleados para probar la aplicación.
+
 ### Internacionalización de la aplicación Ghost Admin
 Se exploró la internacionalización en relación con el administrador del CMS Ghost. Al revisar la documentación de la herramienta, se observó que actualmente solo permite la traducción del tema a diferentes idiomas desde la perspectiva del usuario tipo miembro, limitando esta función solo a la aplicación y no al panel de administración. Sin embargo, se identificó un inconveniente importante: el tema de traducción se encuentra en una fase BETA, lo que significa que no abarca la traducción completa del sitio, sino únicamente algunas secciones.
 
