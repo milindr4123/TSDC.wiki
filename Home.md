@@ -31,8 +31,6 @@ A pesar de esta experiencia negativa, la investigación proporcionó informació
 ## Listado de incidencias
 [Incidencias en ABP Ghost](https://github.com/milindr4123/TSDC/wiki/Listado-Incidencias-ABP-Ghost)
 
-## Enlace al video de explicación
-
 # Semana 7
 ## Generación 120 escenarios
 [120 escenarios](https://github.com/milindr4123/TSDC/wiki/Generaci%C3%B3n-120-escenarios)
