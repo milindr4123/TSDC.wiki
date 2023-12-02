@@ -51,3 +51,5 @@ A continuación se listan las incidencias encontradas en la ejecución de las pr
 | #53 | Error en autenticación |
 | #54 | Error visualización Filtrar Miembros |
 | #55 | Error visualización icono configuraciones en Members |
+| #56 | Error AL guardar integración con slack sin diligenciar la URL del slack |
+| #57 | Error Al ingresar a la opción de newsletter y crear un nuevo con caracteres especiales, permite la creación. |
