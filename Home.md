@@ -3,7 +3,7 @@ Welcome to the TSDC wiki!
 # Semana 8
 
 ## Video de estrategia de pruebas
-(Enlace)[https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadas305/EQb4rQyzBqZGrwihb1fjpAwBkhfuqKk8oHNtYpzjgW08pA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=6rhjDl]
+[Enlace](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadas305/EQb4rQyzBqZGrwihb1fjpAwBkhfuqKk8oHNtYpzjgW08pA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=6rhjDl)
 
 ## Estrategia de pruebas
 Estrategia de pruebas
